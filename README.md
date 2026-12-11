@@ -17,7 +17,7 @@ This is available to everyone with two prerequisites:
   - All public repositories are auto-enrolled for free by GitHub.
   - All private/internal repositories have to be enrolled either per-repo or with an organization-level policy.
 
-Once those prerequisites are met, an organization administrator can opt in to this by sending a TDX ticket to `NUIT-CI-PS-CloudOps` asking them to add your organization to the 'GitHub Actions Analysis (PR)' enterprise ruleset.
+Once those prerequisites are met, an organization administrator can opt in to this from their organization -> Settings -> Custom Properties -> Organization Properties by toggling on `enable-github-actions-linter`.
 
 No other changes are needed. When the SDCC has a new version of the pipeline, they will work with CloudOps to update it for everyone. 
 
